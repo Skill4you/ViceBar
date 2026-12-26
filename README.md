@@ -4,6 +4,12 @@
 
 Versione / Release **1.0.0** · macOS Apple Silicon (ARM64) · Windows x64 · Italiano / English
 
+> **Stato del repository / Repository status — Distribuzione binaria / Binary distribution**
+>
+> **IT:** Questo repository ospita documentazione e pacchetti compilati nelle [Releases](../../releases). I link automatici di GitHub «Source code (zip)» e «Source code (tar.gz)» sono snapshot dei file del repository, **non** gli archivi dei sorgenti dell'applicazione. I sorgenti originali non sono pubblicati qui; di conseguenza, non è possibile verificare o riprodurre la compilazione a partire da questo repository. Il software è distribuito in forma compilata; il codice sorgente resta riservato. Non è concessa una licenza open source. Gli hash SHA-256 consentono di confrontare i pacchetti con i valori pubblicati; non attestano sicurezza, firma o riproducibilità.
+>
+> **EN:** This repository hosts documentation and compiled packages in [Releases](../../releases). GitHub's automatic “Source code (zip)” and “Source code (tar.gz)” links are repository snapshots, **not** application source archives. Original source code is not published here; therefore builds cannot be audited or reproduced from this repository. The software is distributed in binary form; source code remains reserved. No open-source license is granted. SHA-256 hashes enable users to compare packages against the published values; they do not establish security, signing or reproducibility.
+
 ## Italiano
 
 Un popover desktop accessibile dalla barra dei menu di macOS o dall'area di notifica di Windows. Riunisce gli strumenti quotidiani senza occupare il centro del desktop.
