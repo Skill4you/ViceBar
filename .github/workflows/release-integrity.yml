@@ -1,0 +1,30 @@
+name: Release integrity (not application tests)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - SHA256SUMS.txt
+      - tools/verify_release.py
+      - tests/test_verify_release.py
+      - .github/workflows/release-integrity.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test release verifier
+        run: python3 -m unittest discover -s tests -v
+      - name: Retrieve latest public release metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/$GITHUB_REPOSITORY/releases/latest" > "$RUNNER_TEMP/release.json"
+      - name: Compare release digests with repository manifest
+        run: python3 tools/verify_release.py --release-json "$RUNNER_TEMP/release.json"

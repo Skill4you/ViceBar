@@ -90,6 +90,12 @@ These are standalone Electron packages. Minimum OS versions and code signing/not
 
 © 2026 Francesco Pollasto. Public binary distribution; source code is reserved. No open-source license is granted. Bundled third-party components retain their own licenses.
 
+## Release integrity / Integrità dei rilasci
+
+**IT:** Verifica tutti i pacchetti scaricati con Python 3 (senza dipendenze esterne): `python tools/verify_release.py --directory PERCORSO_DOWNLOAD`. Il controllo automatico in Actions confronta esclusivamente i digest SHA-256 dichiarati dall'API GitHub con il manifest; i test associati verificano il verificatore, non l'applicazione. Non sostituisce test di installazione, firma o revisione dei sorgenti.
+
+**EN:** Verify all downloaded release packages using Python 3 (no third-party dependencies): `python tools/verify_release.py --directory DOWNLOAD_PATH`. The Actions check compares GitHub-reported SHA-256 digests with the manifest; accompanying tests cover the verifier, not the application. This does not replace installation testing, signing or source review.
+
 ---
 
 Un progetto di / A project by **Francesco Pollasto**.
